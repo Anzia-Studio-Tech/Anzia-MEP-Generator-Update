@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "release_date": "9 Desember 2026",
+  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-MEP-Generator-Update/releases/download/v1.0.0/Anzia_MEP-Generator_v1.0.0.rbz",
+  "changelog": [
+    "Rilis perdana Anzia MEP-Generator v1.0.0",
+    "Plumbing, Valve, Faucet, Electrical Conduit, Electrical Fittings, Mechanical Ventilation",
+    "Sistem lisensi offline & updater online"
+  ]
+}
